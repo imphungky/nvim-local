@@ -4,6 +4,6 @@ vim.pack.add {
 
 require('yazi').setup {}
 
-vim.keymap.set({ 'n', 'v' }, '<leader>-', '<cmd>Yazi<cr>', {
+vim.keymap.set({ 'n', 'v' }, '<leader>y', '<cmd>Yazi<cr>', {
   desc = 'Open Yazi',
 })
